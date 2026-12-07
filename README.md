@@ -1,7 +1,7 @@
 # Personal Expense Tracker & Budget Advisor
 
 ## Introduction
-This is a beginner-friendly Python project designed to help college students record income and expenses, manage category-wise monthly budgets and understand their spending.
+This is a beginner-friendly Python project designed to help people record income and expenses, manage category-wise monthly budgets and understand their spending.
 
 ## Features
 - Add income and expenses
@@ -50,5 +50,3 @@ python main.py
 Transaction date: `YYYY-MM-DD`
 Budget/chart month: `YYYY-MM`
 
-## Note
-Budget changes made from the menu last only for the current program session. To change default budgets permanently, edit the dictionary in `budget.py`.
