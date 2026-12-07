@@ -1,4 +1,4 @@
-# Personal Expense Tracker & Budget Advisor
+.# Personal Expense Tracker & Budget Advisor
 
 ## Introduction
 This is a beginner-friendly Python project designed to help people record income and expenses, manage category-wise monthly budgets and understand their spending.
